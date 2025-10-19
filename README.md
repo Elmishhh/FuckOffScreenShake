@@ -1,2 +1,2 @@
-# DDTestmod
-i cant be bothered to make a new project for this
+# FuckOffScreenShake
+removes screenshake, if you find a bug ping me, discord: @elmishh
